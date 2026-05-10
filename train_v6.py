@@ -55,7 +55,7 @@ from config import settings
 from data_fetch_upstox import fetch_historical_data
 from dataset_v2 import StockDatasetV2, build_multi_stock_dataset
 from features_v6 import FEATURE_COLS, add_features_v6
-from model_v2 import StockForecastNet
+from model_v6 import StockForecastNet
 
 
 # ─── Defaults ─────────────────────────────────────────────────────────────────
